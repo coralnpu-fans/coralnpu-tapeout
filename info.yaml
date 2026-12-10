@@ -23,17 +23,17 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
+  ui[0]: "Clock"
+  ui[1]: "bit0"
+  ui[2]: "bit1"
+  ui[3]: "bit2"
   ui[4]: ""
   ui[5]: ""
   ui[6]: ""
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
+  uo[0]: "uart_r"
   uo[1]: ""
   uo[2]: ""
   uo[3]: ""
@@ -43,7 +43,7 @@ pinout:
   uo[7]: ""
 
   # Bidirectional pins
-  uio[0]: ""
+  uio[0]: "uart_t"
   uio[1]: ""
   uio[2]: ""
   uio[3]: ""

@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It will run a bare binary from outside memory directly
 
 ## How to test
 
-Explain how to use your project
+This chip need to be connect to a dev board which provide flash or dram
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+1. UART
